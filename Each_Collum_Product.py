@@ -5,4 +5,4 @@ a = np.array([[2, 3, 4],
 
 result = np.prod(a, axis=0)
 
-print("Column Products:", result)
+print("Column Products::", result)
