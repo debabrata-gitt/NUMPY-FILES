@@ -1,3 +1,3 @@
 import numpy as np 
-arr=np.arange(1,51)
+arr=np.arange(1,101)
 print(arr)
