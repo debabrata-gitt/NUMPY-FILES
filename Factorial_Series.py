@@ -1,6 +1,6 @@
 import numpy as np
 
-a = np.arange(1, 10)
+a = np.arange(1, 12)
 
 result = np.cumprod(a)
 
