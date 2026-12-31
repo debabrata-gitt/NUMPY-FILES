@@ -2,6 +2,6 @@ import numpy as np
 
 arr = np.array([10, 20, 30, 40, 50])
 
-result = np.delete(arr, 2)
+result = np.delete(arr, 3)
 
 print("Updated Array:", result)
